@@ -2301,6 +2301,11 @@
 	],
 	"video": [
 		{
+			"title": "Caption Pace",
+			"description": "Check SRT and WebVTT captions for timing overlaps, short gaps, and reading speed. Subtitle files stay on the device. Download a filterable HTML report for offline review.",
+			"url": "https://jsksjosk199-lang.github.io/caption-pace/"
+		},
+		{
 			"title": "Video accessibility guide for content creators and viewers",
 			"description": "Accessible videos not only help those with disabilities but benefits others who want to engage with your videos. Here's what you need to know to make your videos accessible.",
 			"additional": "Adobe",
